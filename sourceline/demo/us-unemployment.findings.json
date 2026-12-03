@@ -1,0 +1,51 @@
+{
+  "title": "U.S. national unemployment rate (U-3)",
+  "source": "U.S. Bureau of Labor Statistics, Current Population Survey, series LNS14000000",
+  "source_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/LNS14000000",
+  "retrieved": "2026-12-02",
+  "findings": {
+    "n": 33,
+    "first_date": "2024-01",
+    "last_date": "2026-10",
+    "first_value": 3.7,
+    "last_value": 4.1,
+    "last_preliminary": false,
+    "min_value": 3.7,
+    "max_value": 4.5,
+    "mean": 4.1667,
+    "change_pp": 0.4,
+    "change_pct": 10.81,
+    "trend_per_month": 0.011,
+    "trend_direction": "rising",
+    "largest_moves": [
+      {
+        "from": "2024-01",
+        "to": "2024-02",
+        "delta": 0.2
+      },
+      {
+        "from": "2024-05",
+        "to": "2024-06",
+        "delta": 0.2
+      },
+      {
+        "from": "2025-01",
+        "to": "2025-02",
+        "delta": 0.2
+      }
+    ],
+    "outliers": [
+      {
+        "date": "2024-01",
+        "value": 3.7
+      }
+    ],
+    "skipped": [
+      {
+        "date": "2025-10",
+        "reason": "missing in source (BLS '-' placeholder)"
+      }
+    ],
+    "n_skipped": 1
+  }
+}

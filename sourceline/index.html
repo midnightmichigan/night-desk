@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SourceLine — a verifiable data-story workbench</title>
+<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:2em auto;padding:0 1em;color:#222;line-height:1.5}
+h1{font-size:1.6em} h2{font-size:1.2em;margin-top:1.5em} a{color:#1a5fb4}
+code{background:#f2f2f2;padding:.1em .3em;border-radius:3px}
+pre{background:#f2f2f2;padding:.8em;overflow-x:auto;border-radius:4px}
+.muted{color:#555;font-size:.9em}</style></head>
+<body>
+<h1>SourceLine</h1>
+<p><strong>A verifiable data-story workbench for data journalism.</strong>
+Free and open source (MIT). Launched December 2026 by Dakota McCall /
+The Night Desk.</p>
+<p>SourceLine turns a public dataset into a verified data story: it ingests a
+dated series, computes change, trend, largest moves and outliers, draws a
+chart, and publishes a standalone report where <strong>every number traces to
+a source row</strong> — with missing data disclosed and never imputed, and
+preliminary figures flagged as preliminary.</p>
+<h2>The tool</h2>
+<p><a href="sourceline.py">sourceline.py</a> — stdlib-only Python, no
+dependencies, no accounts, no paid software. Source code is in
+<a href="https://github.com/midnightmichigan/night-desk/tree/main/sourceline">the public repository</a> (in the Night Desk site repo).</p>
+<pre>python3 sourceline.py --csv demo/mi-unemployment.csv \
+    --title "Michigan unemployment rate" \
+    --source "U.S. Bureau of Labor Statistics, Local Area Unemployment Statistics (LAUS), series LASST260000000000003" \
+    --source-url "https://api.bls.gov/publicAPI/v1/timeseries/data/LASST260000000000003" \
+    --out demo/mi-unemployment</pre>
+<h2>Example journalism made with it</h2>
+<ul>
+<li><a href="demo/mi-unemployment.html">Michigan unemployment rate, Jan 2024 – Oct 2026</a>
+— 3.9% → 5.0% (preliminary), +1.10 points, rising trend. Oct 2025 is
+missing at BLS and disclosed as a data gap, not estimated.
+(<a href="demo/mi-unemployment.findings.json">findings JSON</a>,
+<a href="demo/mi-unemployment.csv">source CSV</a>)</li>
+<li><a href="demo/us-unemployment.html">U.S. national unemployment rate (U-3), Jan 2024 – Oct 2026</a>
+— 4.1% Oct 2026, +0.40 points over the window.
+(<a href="demo/us-unemployment.findings.json">findings JSON</a>,
+<a href="demo/us-unemployment.csv">source CSV</a>)</li>
+</ul>
+<h2>Method</h2>
+<p>Change, trend (least-squares fit), largest month-to-month moves, and
+outliers (&gt; 2σ from the mean) are computed from the source rows. Months
+missing in the source are listed as data gaps — omitted, never estimated.
+Preliminary values are labelled preliminary. No values are edited, imputed,
+or estimated at any step. Data: U.S. Bureau of Labor Statistics public API
+(v1, no key required), pulled 2026-12-02 and stored unedited.</p>
+<p class="muted">AI disclosure: SourceLine was built with AI assistance (code,
+tests, and report text produced by an AI assistant working from the author's
+brief). Every figure in its reports is computed deterministically from the
+cited public source rows, so the work can be checked without trusting the
+author or the AI: the source CSV, the findings JSON, and the method are all
+published alongside each report.</p>
+<p class="muted">Entered in the NORC Fact Forward Awards 2027, Breakthrough
+Award. License: MIT.</p>
+</body></html>

@@ -1,0 +1,59 @@
+{
+  "title": "Michigan unemployment rate",
+  "source": "U.S. Bureau of Labor Statistics, Local Area Unemployment Statistics (LAUS), series LASST260000000000003",
+  "source_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/LASST260000000000003",
+  "retrieved": "2026-12-02",
+  "findings": {
+    "n": 33,
+    "first_date": "2024-01",
+    "last_date": "2026-10",
+    "first_value": 3.9,
+    "last_value": 5.0,
+    "last_preliminary": true,
+    "min_value": 3.9,
+    "max_value": 5.3,
+    "mean": 4.9121,
+    "change_pp": 1.1,
+    "change_pct": 28.21,
+    "trend_per_month": 0.0183,
+    "trend_direction": "rising",
+    "largest_moves": [
+      {
+        "from": "2024-02",
+        "to": "2024-03",
+        "delta": 0.2
+      },
+      {
+        "from": "2024-03",
+        "to": "2024-04",
+        "delta": 0.2
+      },
+      {
+        "from": "2024-05",
+        "to": "2024-06",
+        "delta": 0.2
+      }
+    ],
+    "outliers": [
+      {
+        "date": "2024-01",
+        "value": 3.9
+      },
+      {
+        "date": "2024-02",
+        "value": 4.0
+      },
+      {
+        "date": "2024-03",
+        "value": 4.2
+      }
+    ],
+    "skipped": [
+      {
+        "date": "2025-10",
+        "reason": "missing in source (BLS '-' placeholder)"
+      }
+    ],
+    "n_skipped": 1
+  }
+}
