@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://midnightmichigan.github.io/night-desk/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://midnightmichigan.github.io/night-desk/about.html</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://midnightmichigan.github.io/night-desk/archive.html</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://midnightmichigan.github.io/night-desk/tip.html</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://midnightmichigan.github.io/night-desk/contact.html</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/night-desk/</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://midnightmichigan.github.io/night-desk/about.html</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/night-desk/archive.html</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/night-desk/tip.html</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/night-desk/contact.html</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/night-desk/articles/patricia-last-cold-case-arrest.html</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/night-desk/assets/img/patricia-last-cold-case-card.png</image:loc></image:image></url>
   <url><loc>https://midnightmichigan.github.io/night-desk/articles/craig-bell-elko-new-market-chief-killed.html</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/night-desk/assets/img/craig-bell-portrait.jpg</image:loc></image:image></url>
   <url><loc>https://midnightmichigan.github.io/night-desk/articles/scot-stines-naked-jail-escape-captured.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/night-desk/assets/img/scot-stines-naked-jail-escape-card.png</image:loc></image:image></url>
   <url><loc>https://midnightmichigan.github.io/night-desk/articles/amir-eskridge-arrested-penn-wood-manhunt.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/night-desk/assets/img/amir-eskridge-manhunt-arrest-card.png</image:loc></image:image></url>
