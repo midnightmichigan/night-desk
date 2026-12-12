@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://midnightmichigan.github.io/night-desk/</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://midnightmichigan.github.io/night-desk/about.html</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://midnightmichigan.github.io/night-desk/archive.html</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://midnightmichigan.github.io/night-desk/tip.html</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://midnightmichigan.github.io/night-desk/contact.html</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/night-desk/</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://midnightmichigan.github.io/night-desk/about.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/night-desk/archive.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/night-desk/tip.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/night-desk/contact.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/night-desk/articles/oakland-marketplace-phalen.html</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/night-desk/assets/img/oakland-marketplace-phalen-card.png</image:loc></image:image></url>
   <url><loc>https://midnightmichigan.github.io/night-desk/articles/mackinac-bridge-walker-arrested.html</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/night-desk/assets/img/mackinac-bridge-walker-card.png</image:loc></image:image></url>
   <url><loc>https://midnightmichigan.github.io/night-desk/articles/kalamazoo-bank-robbery-arrests.html</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/night-desk/assets/img/kalamazoo-bank-robbery-card.png</image:loc></image:image></url>
   <url><loc>https://midnightmichigan.github.io/night-desk/articles/mangione-state-case-proceeds.html</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/night-desk/assets/img/mangione-state-case-card.png</image:loc></image:image></url>
