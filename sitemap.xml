@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://midnightmichigan.github.io/night-desk/</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://midnightmichigan.github.io/night-desk/about.html</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://midnightmichigan.github.io/night-desk/archive.html</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://midnightmichigan.github.io/night-desk/tip.html</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://midnightmichigan.github.io/night-desk/contact.html</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/night-desk/</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://midnightmichigan.github.io/night-desk/about.html</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/night-desk/archive.html</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/night-desk/tip.html</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/night-desk/contact.html</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/night-desk/articles/megan-johns-cold-case-life-sentence.html</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/night-desk/assets/img/megan-johns-cold-case-card.png</image:loc></image:image></url>
   <url><loc>https://midnightmichigan.github.io/night-desk/articles/kalamazoo-juveniles-vehicle-thefts-drone.html</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/night-desk/assets/img/kalamazoo-juveniles-drone-card.png</image:loc></image:image></url>
   <url><loc>https://midnightmichigan.github.io/night-desk/articles/milwaukee-mosque-attack.html</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/night-desk/assets/img/milwaukee-mosque-attack-card.png</image:loc></image:image></url>
   <url><loc>https://midnightmichigan.github.io/night-desk/articles/bark-river-msp-shooting.html</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/night-desk/assets/img/bark-river-msp-shooting-card.png</image:loc></image:image></url>
