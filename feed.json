@@ -6,6 +6,14 @@
  "description": "News for the Graveyard Crew — true crime, breaking news, and the stories that keep you up at night.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/night-desk/articles/milwaukee-coats-charged.html",
+   "url": "https://midnightmichigan.github.io/night-desk/articles/milwaukee-coats-charged.html",
+   "title": "Gun under a pillow, a 6-year-old shot in the neck — Milwaukee mother and son charged",
+   "summary": "Prosecutors say a child found Samantha Coats' loaded handgun under her pillow and accidentally shot a 6-year-old in the neck. Coats and her 17-year-old son are now charged.",
+   "date_published": "2026-12-15T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/night-desk/assets/img/milwaukee-coats-charged-card.png"
+  },
+  {
    "id": "https://midnightmichigan.github.io/night-desk/articles/shelby-township-teen-killed.html",
    "url": "https://midnightmichigan.github.io/night-desk/articles/shelby-township-teen-killed.html",
    "title": "17-year-old girl killed in Shelby Township; suspect in custody, police say",
@@ -156,14 +164,6 @@
    "summary": "Milwaukee police say a 19-year-old opened fire outside the Islamic Da'wa Center during Friday prayers Dec. 11, killing David Alston, 21, and wounding another man before an armed bystander shot him.",
    "date_published": "2026-12-12T12:00:00Z",
    "image": "https://midnightmichigan.github.io/night-desk/assets/img/milwaukee-mosque-attack-card.png"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/night-desk/articles/bark-river-msp-shooting.html",
-   "url": "https://midnightmichigan.github.io/night-desk/articles/bark-river-msp-shooting.html",
-   "title": "Trooper fatally shoots Bark River man after Gladstone gunfire",
-   "summary": "Michigan State Police say a 30-year-old Bark River man was fatally shot late Dec. 11 during warrant service in Delta County, after a reported attempted homicide in Gladstone earlier that day.",
-   "date_published": "2026-12-12T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/night-desk/assets/img/bark-river-msp-shooting-card.png"
   }
  ]
 }
