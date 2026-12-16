@@ -6,6 +6,14 @@
  "description": "News for the Graveyard Crew — true crime, breaking news, and the stories that keep you up at night.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/night-desk/articles/tiffany-henyard-indicted.html",
+   "url": "https://midnightmichigan.github.io/night-desk/articles/tiffany-henyard-indicted.html",
+   "title": "Former Dolton mayor Tiffany Henyard indicted, arrested in Georgia",
+   "summary": "Federal prosecutors allege Tiffany Henyard and Kamal Woods embezzled Dolton and Thornton Township funds for travel, hotels and a \"Glam Squad.\" Both are presumed innocent.",
+   "date_published": "2026-12-15T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/night-desk/assets/img/tiffany-henyard-indicted-card.png"
+  },
+  {
    "id": "https://midnightmichigan.github.io/night-desk/articles/quason-porter-animal-case.html",
    "url": "https://midnightmichigan.github.io/night-desk/articles/quason-porter-animal-case.html",
    "title": "Accused of beheading a dog and a cat — Detroit man held in Genesee County",
@@ -156,14 +164,6 @@
    "summary": "On the 35th anniversary of off-duty detective Jim Morrison's Covent Garden murder, London police say DNA recovered from his clothing belongs to his killer — and Crimestoppers will pay up to £70,000 for a name.",
    "date_published": "2026-12-13T12:00:00Z",
    "image": "https://midnightmichigan.github.io/night-desk/assets/img/jim-morrison-cold-case-card.png"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/night-desk/articles/megan-johns-cold-case-life-sentence.html",
-   "url": "https://midnightmichigan.github.io/night-desk/articles/megan-johns-cold-case-life-sentence.html",
-   "title": "Her neighbor did it. DNA proved it 32 years later — life sentence in 1994 Megan Johns murder",
-   "summary": "A Dallas County jury needed less than two hours Thursday to convict Darryl Patrick Goggans of murdering his Irving neighbor Megan Johns in 1994, after DNA from her fingernails and blood at the scene matched him.",
-   "date_published": "2026-12-13T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/night-desk/assets/img/megan-johns-cold-case-card.png"
   }
  ]
 }
