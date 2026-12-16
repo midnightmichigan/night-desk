@@ -6,6 +6,14 @@
  "description": "News for the Graveyard Crew — true crime, breaking news, and the stories that keep you up at night.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/night-desk/articles/baton-rouge-walmart-shooting.html",
+   "url": "https://midnightmichigan.github.io/night-desk/articles/baton-rouge-walmart-shooting.html",
+   "title": "Execution-style Walmart shooting in Baton Rouge leaves 22-year-old dead; third suspect sought",
+   "summary": "Baton Rouge police say Toburren Lindsey Jr., 22, was killed Monday outside the Walmart on North Mall Drive. Trenten Gray, 21, is charged, a second suspect was wounded by police, and a third was still being sought Monday evening.",
+   "date_published": "2026-12-16T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/night-desk/assets/img/baton-rouge-walmart-shooting-card.png"
+  },
+  {
    "id": "https://midnightmichigan.github.io/night-desk/articles/naperville-family-shooting.html",
    "url": "https://midnightmichigan.github.io/night-desk/articles/naperville-family-shooting.html",
    "title": "Mother and 9-year-old daughter killed in Naperville shooting; 7-year-old son critical",
@@ -156,14 +164,6 @@
    "summary": "Victoria Barrios, 18, was killed in a 2019 Santa Ana drive-by police say she was never the target of. This week detectives named Nathanial Chico Price, 25, as one of three suspects — and two are still unidentified.",
    "date_published": "2026-12-13T12:00:00Z",
    "image": "https://midnightmichigan.github.io/night-desk/assets/img/victoria-barrios-surveillance.jpg"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/night-desk/articles/kelly-morrisseau-cold-case-reward.html",
-   "url": "https://midnightmichigan.github.io/night-desk/articles/kelly-morrisseau-cold-case-reward.html",
-   "title": "20 years unsolved — $100,000 reward for Kelly Morrisseau's killer",
-   "summary": "Kelly Morrisseau, 27, a mother of three pregnant with her fourth child, was found stabbed in Gatineau Park on Dec. 10, 2006. Twenty years on, Gatineau police have doubled the reward to up to $100,000.",
-   "date_published": "2026-12-13T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/night-desk/assets/img/kelly-morrisseau-reward-poster.jpg"
   }
  ]
 }
