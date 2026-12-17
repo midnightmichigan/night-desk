@@ -6,6 +6,14 @@
  "description": "News for the Graveyard Crew — true crime, breaking news, and the stories that keep you up at night.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/night-desk/articles/michelle-hallock-guardian.html",
+   "url": "https://midnightmichigan.github.io/night-desk/articles/michelle-hallock-guardian.html",
+   "title": "She was trusted with their money. Prosecutors say she stole from 16 vulnerable adults.",
+   "summary": "Michelle Lynne Hallock, 52, of Gowen, was arraigned Dec. 15 in Ithaca on 17 felony charges for allegedly embezzling from 16 vulnerable adult wards.",
+   "date_published": "2026-12-16T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/night-desk/assets/img/michelle-hallock-guardian-card.png"
+  },
+  {
    "id": "https://midnightmichigan.github.io/night-desk/articles/palm-coast-butkiewicz-mother.html",
    "url": "https://midnightmichigan.github.io/night-desk/articles/palm-coast-butkiewicz-mother.html",
    "title": "He told deputies he found his mother dead. Detectives say he killed her four days earlier.",
@@ -156,14 +164,6 @@
    "summary": "Dorothy Sparks, 93, was found murdered at her Princeton, Kentucky home on April 18, 2024. Kentucky State Police announced Dec. 9 the reward has jumped from $11,000 to $50,000 — and there is still no arrest.",
    "date_published": "2026-12-14T12:00:00Z",
    "image": "https://midnightmichigan.github.io/night-desk/assets/img/dorothy-sparks-cold-case-card.png"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/night-desk/articles/neville-hudson-cold-case-columbus.html",
-   "url": "https://midnightmichigan.github.io/night-desk/articles/neville-hudson-cold-case-columbus.html",
-   "title": "33 years, no arrest — Columbus asks again who killed Neville Hudson",
-   "summary": "Central Ohio Crime Stoppers made Neville Hudson's 1993 Columbus homicide its Crime of the Week on Dec. 13, with a cash reward for information leading to an arrest and/or indictment. Tips are anonymous.",
-   "date_published": "2026-12-14T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/night-desk/assets/img/neville-hudson-crime-stoppers.png"
   }
  ]
 }
