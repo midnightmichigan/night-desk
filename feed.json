@@ -6,6 +6,14 @@
  "description": "News for the Graveyard Crew — true crime, breaking news, and the stories that keep you up at night.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/night-desk/articles/detroit-fentanyl-vape-pens.html",
+   "url": "https://midnightmichigan.github.io/night-desk/articles/detroit-fentanyl-vape-pens.html",
+   "title": "250 fentanyl-laced vape pens seized in a Detroit home — a first for the city, feds say",
+   "summary": "DEA agents searching a Detroit home Wednesday seized 250 fentanyl-laced vape pens plus bricks of fentanyl and heroin, federal prosecutors say. Reginald Davis, 74, was detained pending a hearing next week.",
+   "date_published": "2026-12-17T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/night-desk/assets/img/detroit-fentanyl-vape-card.png"
+  },
+  {
    "id": "https://midnightmichigan.github.io/night-desk/articles/southfield-barricade.html",
    "url": "https://midnightmichigan.github.io/night-desk/articles/southfield-barricade.html",
    "title": "Husband shot in the chest, wife barricaded inside — now in custody in Southfield",
@@ -156,14 +164,6 @@
    "summary": "Bloomington police announced Monday morning that an arrest warrant has been issued for Nikolas Ray Bridgewater, 19, on murder and criminal recklessness charges in Sunday's fatal College Mall Foot Locker shooting. Police say he is armed and dangerous and should not be approached.",
    "date_published": "2026-12-14T12:00:00Z",
    "image": "https://midnightmichigan.github.io/night-desk/assets/img/nikolas-bridgewater-bpd-handout.jpg"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/night-desk/articles/college-mall-bloomington-shooting.html",
-   "url": "https://midnightmichigan.github.io/night-desk/articles/college-mall-bloomington-shooting.html",
-   "title": "19-year-old killed inside College Mall Foot Locker — suspect fled, IU locked down",
-   "summary": "A 19-year-old man was fatally shot inside the Foot Locker at College Mall in Bloomington, Indiana on Sunday afternoon, Dec. 13. Police say the suspect fled, Indiana University issued an active-shooter shelter alert, and no arrest had been announced Sunday night.",
-   "date_published": "2026-12-14T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/night-desk/assets/img/college-mall-bloomington-shooting-card.png"
   }
  ]
 }
