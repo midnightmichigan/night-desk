@@ -6,6 +6,14 @@
  "description": "News for the Graveyard Crew — true crime, breaking news, and the stories that keep you up at night.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/night-desk/articles/carlos-castro-guilty-deli-murder.html",
+   "url": "https://midnightmichigan.github.io/night-desk/articles/carlos-castro-guilty-deli-murder.html",
+   "title": "Guilty — Carlos Castro convicted in Huntington Station deli murder, faces 25 years to life",
+   "summary": "A Suffolk County jury convicted Carlos Castro, 27, of second-degree murder in the April shooting of Steven Rocco, 43, behind the One Stop Deli. Prosecutors say he tried to flee the country before U.S. Marshals caught him in Alabama.",
+   "date_published": "2026-12-17T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/night-desk/assets/img/carlos-castro-mugshot.jpg"
+  },
+  {
    "id": "https://midnightmichigan.github.io/night-desk/articles/benzie-undersheriff-charged.html",
    "url": "https://midnightmichigan.github.io/night-desk/articles/benzie-undersheriff-charged.html",
    "title": "Benzie County undersheriff charged with felonies in alleged student relationship",
@@ -156,14 +164,6 @@
    "summary": "A renewed two-state search didn't find 24-year-old Trey Highsmith, but investigators say it turned up significant evidence. Two men are wanted on murder-related warrants.",
    "date_published": "2026-12-15T12:00:00Z",
    "image": "https://midnightmichigan.github.io/night-desk/assets/img/trey-highsmith-reward-card.png"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/night-desk/articles/jeremiah-jake-reward.html",
-   "url": "https://midnightmichigan.github.io/night-desk/articles/jeremiah-jake-reward.html",
-   "title": "$25,000 reward for answers — FBI still can't say how Jeremiah Jake died",
-   "summary": "Jeremiah Jordan Jake was reported missing in 2019. His remains were found in the Animas River in 2022. On Monday the FBI put up to $25,000 on information that helps solve his death.",
-   "date_published": "2026-12-15T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/night-desk/assets/img/jeremiah-jake-reward-card.png"
   }
  ]
 }
