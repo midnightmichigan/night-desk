@@ -6,6 +6,14 @@
  "description": "News for the Graveyard Crew — true crime, breaking news, and the stories that keep you up at night.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/night-desk/articles/sabrina-hatheway-arrest.html",
+   "url": "https://midnightmichigan.github.io/night-desk/articles/sabrina-hatheway-arrest.html",
+   "title": "Twelve years after Sabrina Hatheway vanished, her boyfriend is charged in her death",
+   "summary": "Sabrina Hatheway, 23, was last seen Dec. 21, 2014, at a Dixfield Road house in Worcester where her boyfriend Kevin Crozier lived. On Thursday, Crozier was reported charged in her death — nearly 12 years to the day she disappeared.",
+   "date_published": "2026-12-18T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/night-desk/assets/img/sabrina-hatheway-card.png"
+  },
+  {
    "id": "https://midnightmichigan.github.io/night-desk/articles/detroit-mccoy-atf-raid.html",
    "url": "https://midnightmichigan.github.io/night-desk/articles/detroit-mccoy-atf-raid.html",
    "title": "Armed man shot climbing out window during ATF raid in Detroit",
@@ -156,14 +164,6 @@
    "summary": "Quason Porter, 28, is charged with second-degree torturing or killing an animal in Detroit and held in Genesee County on a probation violation, officials said. The sheriff says additional charges could be forthcoming.",
    "date_published": "2026-12-15T12:00:00Z",
    "image": "https://midnightmichigan.github.io/night-desk/assets/img/quason-porter-animal-case-card.png"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/night-desk/articles/hessel-currie-arraigned.html",
-   "url": "https://midnightmichigan.github.io/night-desk/articles/hessel-currie-arraigned.html",
-   "title": "Hessel man arraigned on attempted murder after pellet rifle shooting; bond set at $2 million",
-   "summary": "Michigan State Police say Michael Currie Jr. shot a family member several times at close range with a pellet rifle, fled, and was arrested in Sault Ste. Marie.",
-   "date_published": "2026-12-15T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/night-desk/assets/img/hessel-currie-arraigned-card.png"
   }
  ]
 }
