@@ -6,6 +6,14 @@
  "description": "News for the Graveyard Crew — true crime, breaking news, and the stories that keep you up at night.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/night-desk/articles/fiona-holm-reward.html",
+   "url": "https://midnightmichigan.github.io/night-desk/articles/fiona-holm-reward.html",
+   "title": "Her killer is serving life. Fiona Holm has still never been found — £20,000 reward renewed",
+   "summary": "London's Metropolitan Police renewed a £20,000 reward Dec. 18 for information leading to the recovery of Fiona Holm's remains, as her family faces a fourth Christmas without her.",
+   "date_published": "2026-12-18T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/night-desk/assets/img/fiona-holm-reward-card.png"
+  },
+  {
    "id": "https://midnightmichigan.github.io/night-desk/articles/natanis-merasty-reward.html",
    "url": "https://midnightmichigan.github.io/night-desk/articles/natanis-merasty-reward.html",
    "title": "$40,000 reward for Natanis Merasty — missing 19 months, her SUV found repainted and abandoned",
@@ -156,14 +164,6 @@
    "summary": "Baton Rouge police say Toburren Lindsey Jr., 22, was killed Monday outside the Walmart on North Mall Drive. Trenten Gray, 21, is charged, a second suspect was wounded by police, and a third was still being sought Monday evening.",
    "date_published": "2026-12-16T12:00:00Z",
    "image": "https://midnightmichigan.github.io/night-desk/assets/img/baton-rouge-walmart-shooting-card.png"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/night-desk/articles/naperville-family-shooting.html",
-   "url": "https://midnightmichigan.github.io/night-desk/articles/naperville-family-shooting.html",
-   "title": "Mother and 9-year-old daughter killed in Naperville shooting; 7-year-old son critical",
-   "summary": "Naperville police identified Gerald Miller Jr. as the suspect after Chequita Vaughn and her 9-year-old daughter were found dead Tuesday. Her 7-year-old son and Miller remained critical Tuesday night.",
-   "date_published": "2026-12-16T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/night-desk/assets/img/naperville-family-shooting-card.png"
   }
  ]
 }
