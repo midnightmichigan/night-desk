@@ -6,6 +6,14 @@
  "description": "News for the Graveyard Crew — true crime, breaking news, and the stories that keep you up at night.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/night-desk/articles/tj-murray-cold-case-reward.html",
+   "url": "https://midnightmichigan.github.io/night-desk/articles/tj-murray-cold-case-reward.html",
+   "title": "$6,000 reward in T.J. Murray cold case — missing since 2011, now treated as homicide",
+   "summary": "Texas DPS raised the reward Thursday for Thomas \"T.J.\" Murray Jr., 23, last seen leaving a Spring bar in October 2011. He has never been found.",
+   "date_published": "2026-12-17T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/night-desk/assets/img/tj-murray-dps.jpg"
+  },
+  {
    "id": "https://midnightmichigan.github.io/night-desk/articles/carlos-castro-guilty-deli-murder.html",
    "url": "https://midnightmichigan.github.io/night-desk/articles/carlos-castro-guilty-deli-murder.html",
    "title": "Guilty — Carlos Castro convicted in Huntington Station deli murder, faces 25 years to life",
@@ -156,14 +164,6 @@
    "summary": "Shelby Township police say a 17-year-old girl was killed Monday near 23 Mile and Dequindre, and a suspect is in custody. How the two knew each other has not been released.",
    "date_published": "2026-12-15T12:00:00Z",
    "image": "https://midnightmichigan.github.io/night-desk/assets/img/shelby-township-teen-killed-card.png"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/night-desk/articles/trey-highsmith-reward.html",
-   "url": "https://midnightmichigan.github.io/night-desk/articles/trey-highsmith-reward.html",
-   "title": "\"Significant evidence\" found in search for missing Trey Highsmith — $17,000 reward offered",
-   "summary": "A renewed two-state search didn't find 24-year-old Trey Highsmith, but investigators say it turned up significant evidence. Two men are wanted on murder-related warrants.",
-   "date_published": "2026-12-15T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/night-desk/assets/img/trey-highsmith-reward-card.png"
   }
  ]
 }
