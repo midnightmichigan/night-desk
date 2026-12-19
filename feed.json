@@ -6,6 +6,14 @@
  "description": "News for the Graveyard Crew — true crime, breaking news, and the stories that keep you up at night.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/night-desk/articles/riviera-liquor-explosion-reward.html",
+   "url": "https://midnightmichigan.github.io/night-desk/articles/riviera-liquor-explosion-reward.html",
+   "title": "Masked person lights an explosive at a Detroit liquor store — then comes back and throws another inside",
+   "summary": "A masked person in all black set off an explosive at Riviera Liquor Shop on Detroit's east side at 3:45 a.m. Friday, blowing the security gate off its hinges. The owner has doubled the reward to $10,000. Nobody was hurt.",
+   "date_published": "2026-12-19T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/night-desk/assets/img/riviera-liquor-explosion-card.png"
+  },
+  {
    "id": "https://midnightmichigan.github.io/night-desk/articles/jessica-bajorek-reward.html",
    "url": "https://midnightmichigan.github.io/night-desk/articles/jessica-bajorek-reward.html",
    "title": "Police came to her home that afternoon — Jessica Bajorek was never seen again, and rewards now total $20,000",
@@ -156,14 +164,6 @@
    "summary": "A 49-year-old Southfield woman is in custody after allegedly shooting her 63-year-old husband Wednesday night and barricading herself in their Rose Hollow Drive home; he was critical and taken for surgery.",
    "date_published": "2026-12-16T12:00:00Z",
    "image": "https://midnightmichigan.github.io/night-desk/assets/img/southfield-barricade-card.png"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/night-desk/articles/michelle-hallock-guardian.html",
-   "url": "https://midnightmichigan.github.io/night-desk/articles/michelle-hallock-guardian.html",
-   "title": "She was trusted with their money. Prosecutors say she stole from 16 vulnerable adults.",
-   "summary": "Michelle Lynne Hallock, 52, of Gowen, was arraigned Dec. 15 in Ithaca on 17 felony charges for allegedly embezzling from 16 vulnerable adult wards.",
-   "date_published": "2026-12-16T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/night-desk/assets/img/michelle-hallock-guardian-card.png"
   }
  ]
 }
