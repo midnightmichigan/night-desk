@@ -6,6 +6,14 @@
  "description": "News for the Graveyard Crew — true crime, breaking news, and the stories that keep you up at night.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/night-desk/articles/brittney-miller-found-safe.html",
+   "url": "https://midnightmichigan.github.io/night-desk/articles/brittney-miller-found-safe.html",
+   "title": "FOUND SAFE — Brittney Miller, 11, found hiding in bushes a half mile from home after a citizen tip",
+   "summary": "Brittney Ariel Miller, the 11-year-old Port St. Lucie girl at the center of Saturday's AMBER Alert, has been found safe and sound. Sheriff Richard Del Toro said a citizen spotted her hiding in bushes about a half mile from home and alerted deputies.",
+   "date_published": "2026-12-19T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/night-desk/assets/img/brittney-miller-found-card.png"
+  },
+  {
    "id": "https://midnightmichigan.github.io/night-desk/articles/brittney-miller-amber-alert.html",
    "url": "https://midnightmichigan.github.io/night-desk/articles/brittney-miller-amber-alert.html",
    "title": "AMBER Alert in Florida — Brittney Miller, 11, left home barefoot in pajamas Friday night and is still missing",
@@ -156,14 +164,6 @@
    "summary": "Morag Davies, 45, was found stabbed to death in her Retlaw Drive home on Aug. 25, 1988. Thirty-eight years later, Sarnia police have put up a $25,000 reward for information identifying who killed her.",
    "date_published": "2026-12-17T12:00:00Z",
    "image": "https://midnightmichigan.github.io/night-desk/assets/img/morag-davies-reward.jpg"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/night-desk/articles/detroit-fentanyl-vape-pens.html",
-   "url": "https://midnightmichigan.github.io/night-desk/articles/detroit-fentanyl-vape-pens.html",
-   "title": "250 fentanyl-laced vape pens seized in a Detroit home — a first for the city, feds say",
-   "summary": "DEA agents searching a Detroit home Wednesday seized 250 fentanyl-laced vape pens plus bricks of fentanyl and heroin, federal prosecutors say. Reginald Davis, 74, was detained pending a hearing next week.",
-   "date_published": "2026-12-17T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/night-desk/assets/img/detroit-fentanyl-vape-card.png"
   }
  ]
 }
