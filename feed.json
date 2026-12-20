@@ -6,6 +6,14 @@
  "description": "News for the Graveyard Crew — true crime, breaking news, and the stories that keep you up at night.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/night-desk/articles/nathaniel-espino-hernandez-missing.html",
+   "url": "https://midnightmichigan.github.io/night-desk/articles/nathaniel-espino-hernandez-missing.html",
+   "title": "Missing Weather Alert in Raleigh for 1-year-old Nathaniel Espino Hernandez",
+   "summary": "North Carolina issued a Missing Weather Alert Sunday morning for Nathaniel Espino Hernandez, 1, nicknamed Ethan, last known near the 2200 block of North Hills Drive in Raleigh wearing a diaper and a blue T-shirt with lions on it.",
+   "date_published": "2026-12-20T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/night-desk/assets/img/nathaniel-espino-hernandez-card.png"
+  },
+  {
    "id": "https://midnightmichigan.github.io/night-desk/articles/waterford-arson-arrest.html",
    "url": "https://midnightmichigan.github.io/night-desk/articles/waterford-arson-arrest.html",
    "title": "A 10th arrest in the Waterford arson that killed parents and three young sons",
@@ -156,14 +164,6 @@
    "summary": "A 20-year-old who Michigan State Police say climbed out a rear window with a gun as federal agents entered the McCoy Apartments on a search warrant was shot by an ATF agent and an MSP trooper early Thursday. He is expected to survive.",
    "date_published": "2026-12-18T12:00:00Z",
    "image": "https://midnightmichigan.github.io/night-desk/assets/img/detroit-mccoy-atf-raid-card.png"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/night-desk/articles/richard-glossip-free.html",
-   "url": "https://midnightmichigan.github.io/night-desk/articles/richard-glossip-free.html",
-   "title": "Nine execution dates, three last meals — Richard Glossip is finally free",
-   "summary": "A former Oklahoma death row inmate whose murder conviction was thrown out by the U.S. Supreme Court was sentenced Thursday to time served for his role in a 1997 killing, meaning he will not return to prison.",
-   "date_published": "2026-12-17T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/night-desk/assets/img/richard-glossip-card.png"
   }
  ]
 }
