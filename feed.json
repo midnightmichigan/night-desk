@@ -6,6 +6,14 @@
  "description": "News for the Graveyard Crew — true crime, breaking news, and the stories that keep you up at night.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/night-desk/articles/isla-walsh-missing.html",
+   "url": "https://midnightmichigan.github.io/night-desk/articles/isla-walsh-missing.html",
+   "title": "Isla Walsh, 3, has not been seen since January — her mother is due in court Monday",
+   "summary": "Massachusetts State Police and Haverhill police are searching for Isla Walsh, 3, not seen since January 2026. Her 41-year-old mother faces a reckless-endangerment charge tied to authorities' inability to locate her.",
+   "date_published": "2026-12-21T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/night-desk/assets/img/isla-walsh-card.png"
+  },
+  {
    "id": "https://midnightmichigan.github.io/night-desk/articles/osborn-high-charges.html",
    "url": "https://midnightmichigan.github.io/night-desk/articles/osborn-high-charges.html",
    "title": "UPDATE — Father, brother and 18-year-old charged in Osborn High classroom attack",
@@ -156,14 +164,6 @@
    "summary": "A federal judge sentenced Luigi Mangione, 28, to 425 months Friday for the 2024 killing of UnitedHealthcare CEO Brian Thompson — dodging the life sentence prosecutors wanted, with a state murder trial still ahead in February.",
    "date_published": "2026-12-18T12:00:00Z",
    "image": "https://midnightmichigan.github.io/night-desk/assets/img/mangione-sentenced-card.png"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/night-desk/articles/fiona-holm-reward.html",
-   "url": "https://midnightmichigan.github.io/night-desk/articles/fiona-holm-reward.html",
-   "title": "Her killer is serving life. Fiona Holm has still never been found — £20,000 reward renewed",
-   "summary": "London's Metropolitan Police renewed a £20,000 reward Dec. 18 for information leading to the recovery of Fiona Holm's remains, as her family faces a fourth Christmas without her.",
-   "date_published": "2026-12-18T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/night-desk/assets/img/fiona-holm-reward-card.png"
   }
  ]
 }
