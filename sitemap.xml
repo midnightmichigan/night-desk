@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://midnightmichigan.github.io/night-desk/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://midnightmichigan.github.io/night-desk/about.html</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://midnightmichigan.github.io/night-desk/archive.html</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://midnightmichigan.github.io/night-desk/tip.html</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://midnightmichigan.github.io/night-desk/contact.html</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/night-desk/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://midnightmichigan.github.io/night-desk/about.html</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/night-desk/archive.html</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/night-desk/tip.html</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/night-desk/contact.html</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/night-desk/articles/payton-gendron-federal-verdict.html</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/night-desk/assets/img/payton-gendron-federal-verdict-card.png</image:loc></image:image></url>
   <url><loc>https://midnightmichigan.github.io/night-desk/articles/vancouver-wa-apartment-shooting.html</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/night-desk/assets/img/vancouver-wa-apartment-shooting-card.png</image:loc></image:image></url>
   <url><loc>https://midnightmichigan.github.io/night-desk/articles/bay-county-hickmott.html</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/night-desk/assets/img/bay-county-hickmott-card.png</image:loc></image:image></url>
   <url><loc>https://midnightmichigan.github.io/night-desk/articles/livonia-trafficking-operation.html</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/night-desk/assets/img/livonia-trafficking-operation-card.png</image:loc></image:image></url>
