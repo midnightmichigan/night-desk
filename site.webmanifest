@@ -10,10 +10,10 @@
  "lang": "en-US",
  "icons": [
   {
-   "src": "assets/img/bay-county-hickmott-card.png",
+   "src": "assets/img/vancouver-wa-apartment-shooting-card.png",
    "type": "image/png",
    "purpose": "any",
-   "sizes": "1920x1080"
+   "sizes": "1200x630"
   }
  ]
 }
