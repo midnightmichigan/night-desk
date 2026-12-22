@@ -10,10 +10,10 @@
  "lang": "en-US",
  "icons": [
   {
-   "src": "assets/img/west-bloomfield-consignment-card.png",
+   "src": "assets/img/dominique-washington-150-years-card.png",
    "type": "image/png",
    "purpose": "any",
-   "sizes": "1920x1080"
+   "sizes": "1200x630"
   }
  ]
 }
