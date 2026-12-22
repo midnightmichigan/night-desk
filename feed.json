@@ -6,6 +6,14 @@
  "description": "News for the Graveyard Crew — true crime, breaking news, and the stories that keep you up at night.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/night-desk/articles/jackson-7eleven-shooting.html",
+   "url": "https://midnightmichigan.github.io/night-desk/articles/jackson-7eleven-shooting.html",
+   "title": "Two suspects sought after man shot at Jackson County 7-Eleven",
+   "summary": "Blackman-Leoni public safety officials are trying to identify two men and a blue Chevrolet Silverado after a 29-year-old was shot in the leg early Saturday at a 7-Eleven near Airport Road and County Farm Road.",
+   "date_published": "2026-12-22T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/night-desk/assets/img/jackson-7eleven-shooting-card.png"
+  },
+  {
    "id": "https://midnightmichigan.github.io/night-desk/articles/payton-gendron-federal-verdict.html",
    "url": "https://midnightmichigan.github.io/night-desk/articles/payton-gendron-federal-verdict.html",
    "title": "Buffalo supermarket killer convicted on all 27 federal counts, now faces death-penalty phase",
@@ -156,14 +164,6 @@
    "summary": "Brittney Ariel Miller, the 11-year-old Port St. Lucie girl at the center of Saturday's AMBER Alert, has been found safe and sound. Sheriff Richard Del Toro said a citizen spotted her hiding in bushes about a half mile from home and alerted deputies.",
    "date_published": "2026-12-19T12:00:00Z",
    "image": "https://midnightmichigan.github.io/night-desk/assets/img/brittney-miller-found-card.png"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/night-desk/articles/brittney-miller-amber-alert.html",
-   "url": "https://midnightmichigan.github.io/night-desk/articles/brittney-miller-amber-alert.html",
-   "title": "AMBER Alert in Florida — Brittney Miller, 11, left home barefoot in pajamas Friday night and is still missing",
-   "summary": "Brittney Ariel Miller was last seen at 10:57 p.m. Friday leaving her Port St. Lucie home in navy Care Bears pajamas, barefoot, after an argument with her mother. An AMBER Alert went out just after 1 p.m. Saturday as helicopters, drones, K-9s and bloodhounds searched.",
-   "date_published": "2026-12-19T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/night-desk/assets/img/brittney-miller-amber-alert-card.png"
   }
  ]
 }
