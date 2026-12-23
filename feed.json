@@ -6,6 +6,14 @@
  "description": "News for the Graveyard Crew — true crime, breaking news, and the stories that keep you up at night.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/night-desk/articles/warren-drone-stabbing.html",
+   "url": "https://midnightmichigan.github.io/night-desk/articles/warren-drone-stabbing.html",
+   "title": "He hid under a porch in Warren. A thermal drone saw his heat.",
+   "summary": "Warren police say a Drone First Responder unit found Martez Wilson, 35, hiding under a porch after a Dec. 17 gas-station stabbing. He was arraigned Dec. 21 on aggravated domestic violence.",
+   "date_published": "2026-12-22T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/night-desk/assets/img/warren-drone-stabbing-card.png"
+  },
+  {
    "id": "https://midnightmichigan.github.io/night-desk/articles/trey-highsmith-captured-texas.html",
    "url": "https://midnightmichigan.github.io/night-desk/articles/trey-highsmith-captured-texas.html",
    "title": "Manhunt over: two suspects in Trey Highsmith killing captured 700+ miles away in Texas",
@@ -156,14 +164,6 @@
    "summary": "A man in his 20s was arrested in Co. Monaghan on Sunday, Dec. 20, shortly after crossing back into Ireland from Northern Ireland, in the investigation into the Oct. 13 Waterford house fire that killed five members of the English family.",
    "date_published": "2026-12-20T12:00:00Z",
    "image": "https://midnightmichigan.github.io/night-desk/assets/img/waterford-arson-arrest-card.png"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/night-desk/articles/gordon-lambert-reward.html",
-   "url": "https://midnightmichigan.github.io/night-desk/articles/gordon-lambert-reward.html",
-   "title": "He escaped prison in 1987 — nearly 40 years later, the reward to find him just jumped to $12,500",
-   "summary": "Gordon Eugene Lambert walked out of an Ohio prison on Aug. 24, 1987, and has not been seen since. The U.S. Marshals just raised the reward for information leading to his capture to up to $12,500.",
-   "date_published": "2026-12-20T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/night-desk/assets/img/gordon-lambert-reward-card.png"
   }
  ]
 }
