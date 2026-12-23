@@ -6,6 +6,14 @@
  "description": "News for the Graveyard Crew — true crime, breaking news, and the stories that keep you up at night.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/night-desk/articles/bay-county-hickmott-homicide.html",
+   "url": "https://midnightmichigan.github.io/night-desk/articles/bay-county-hickmott-homicide.html",
+   "title": "UPDATE — It was homicide: autopsy confirms Bay County homeowner Joseph Hickmott was killed",
+   "summary": "Michigan State Police said Dec. 22 an autopsy confirmed 63-year-old Joseph Hickmott's death was a homicide, and investigators believe Jordan Lavictoire, 28, was responsible.",
+   "date_published": "2026-12-23T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/night-desk/assets/img/bay-county-hickmott-homicide-card.png"
+  },
+  {
    "id": "https://midnightmichigan.github.io/night-desk/articles/antonio-maultsby-reward.html",
    "url": "https://midnightmichigan.github.io/night-desk/articles/antonio-maultsby-reward.html",
    "title": "A 7-year-old was killed inside a Chadbourn home. North Carolina is now offering up to $25,000.",
@@ -156,14 +164,6 @@
    "summary": "Steven Lynn Gunter, 62, left his Pope County home before 4 a.m. Tuesday and never arrived. Saturday night his wife and daughter were booked on first-degree murder charges, and searchers found a body in northern Pope County.",
    "date_published": "2026-12-20T12:00:00Z",
    "image": "https://midnightmichigan.github.io/night-desk/assets/img/steven-gunter-arrests.jpg"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/night-desk/articles/nathaniel-espino-hernandez-missing.html",
-   "url": "https://midnightmichigan.github.io/night-desk/articles/nathaniel-espino-hernandez-missing.html",
-   "title": "Missing Weather Alert in Raleigh for 1-year-old Nathaniel Espino Hernandez",
-   "summary": "North Carolina issued a Missing Weather Alert Sunday morning for Nathaniel Espino Hernandez, 1, nicknamed Ethan, last known near the 2200 block of North Hills Drive in Raleigh wearing a diaper and a blue T-shirt with lions on it.",
-   "date_published": "2026-12-20T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/night-desk/assets/img/nathaniel-espino-hernandez-card.png"
   }
  ]
 }
