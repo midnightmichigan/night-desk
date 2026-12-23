@@ -6,6 +6,14 @@
  "description": "News for the Graveyard Crew — true crime, breaking news, and the stories that keep you up at night.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/night-desk/articles/kalamazoo-carjacking-ambulance.html",
+   "url": "https://midnightmichigan.github.io/night-desk/articles/kalamazoo-carjacking-ambulance.html",
+   "title": "Carjacking chase ends with vehicle rear-ending ambulance in Kalamazoo",
+   "summary": "A 37-year-old Kalamazoo man suspected in a Wednesday-morning carjacking is in custody after a police pursuit ended with the vehicle rear-ending a Life ambulance, Kalamazoo Department of Public Safety said via WKZO.",
+   "date_published": "2026-12-23T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/night-desk/assets/img/kalamazoo-carjacking-ambulance-card.png"
+  },
+  {
    "id": "https://midnightmichigan.github.io/night-desk/articles/dexter-scales-reward.html",
    "url": "https://midnightmichigan.github.io/night-desk/articles/dexter-scales-reward.html",
    "title": "$25,000 reward added for double-murder suspect on the run more than 18 months",
@@ -156,14 +164,6 @@
    "summary": "Jaeda Starks-Pickett, 18, her father Jimmy Jermaine Starks, 54, and her brother Jermaine Starks, 39, face misdemeanor assault charges over the Dec. 15 attack on a 16-year-old Osborn High student, prosecutors say.",
    "date_published": "2026-12-21T12:00:00Z",
    "image": "https://midnightmichigan.github.io/night-desk/assets/img/osborn-high-charges-card.png"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/night-desk/articles/detroit-officers-crash-scene.html",
-   "url": "https://midnightmichigan.github.io/night-desk/articles/detroit-officers-crash-scene.html",
-   "title": "Suspected drunk driver plows into Detroit patrol cars blocking a crash scene — 4 officers hurt",
-   "summary": "Four Detroit officers were hurt Sunday morning when a suspected drunk driver drove through a blocked crash scene at Gratiot and Harper and struck multiple scout cars, police said.",
-   "date_published": "2026-12-20T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/night-desk/assets/img/detroit-officers-crash-scene-card.png"
   }
  ]
 }

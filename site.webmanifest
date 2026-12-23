@@ -10,10 +10,10 @@
  "lang": "en-US",
  "icons": [
   {
-   "src": "assets/img/dexter-scales-reward-card.png",
+   "src": "assets/img/kalamazoo-carjacking-ambulance-card.png",
    "type": "image/png",
    "purpose": "any",
-   "sizes": "1920x1080"
+   "sizes": "1200x630"
   }
  ]
 }
