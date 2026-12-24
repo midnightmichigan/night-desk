@@ -10,10 +10,10 @@
  "lang": "en-US",
  "icons": [
   {
-   "src": "assets/img/keith-warren-reopened-card.png",
+   "src": "assets/img/detroit-8mile-gas-station-card.png",
    "type": "image/png",
    "purpose": "any",
-   "sizes": "1200x630"
+   "sizes": "1920x1080"
   }
  ]
 }
