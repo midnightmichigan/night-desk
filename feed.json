@@ -6,6 +6,14 @@
  "description": "News for the Graveyard Crew — true crime, breaking news, and the stories that keep you up at night.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/night-desk/articles/kristin-carnahan-arrest.html",
+   "url": "https://midnightmichigan.github.io/night-desk/articles/kristin-carnahan-arrest.html",
+   "title": "Michigan woman killed visiting family for Christmas — man arrested, charged with murder",
+   "summary": "Kristin Carnahan, a Michigan prosthetist-orthotist visiting family in Columbus, Georgia, was shot multiple times Dec. 23. On Christmas Eve police announced Curtis Lee Spivey, 46, was arrested and charged with murder.",
+   "date_published": "2026-12-24T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/night-desk/assets/img/kristin-carnahan-arrest-card.png"
+  },
+  {
    "id": "https://midnightmichigan.github.io/night-desk/articles/dekalb-flintwood-shooting.html",
    "url": "https://midnightmichigan.github.io/night-desk/articles/dekalb-flintwood-shooting.html",
    "title": "Man seriously injured in early Christmas Eve shooting in DeKalb County",
@@ -156,14 +164,6 @@
    "summary": "FBI Detroit and Livonia police say a two-day operation identified and assisted 10 people who may have been victims of human trafficking or sexual exploitation, and led to arrests for alleged state-law violations.",
    "date_published": "2026-12-21T12:00:00Z",
    "image": "https://midnightmichigan.github.io/night-desk/assets/img/livonia-trafficking-operation-card.png"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/night-desk/articles/lina-khil-reward.html",
-   "url": "https://midnightmichigan.github.io/night-desk/articles/lina-khil-reward.html",
-   "title": "Five years missing — reward for Lina Khil now more than $290,000",
-   "summary": "Lina Khil was 3 when she vanished from a San Antonio apartment playground on Dec. 20, 2021. Five years later, her father is pleading for answers, the reward has risen past $290,000, and the family wants Texas cold-case investigators brought in.",
-   "date_published": "2026-12-21T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/night-desk/assets/img/lina-khil-reward-card.png"
   }
  ]
 }
