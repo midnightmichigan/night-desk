@@ -6,6 +6,14 @@
  "description": "News for the Graveyard Crew — true crime, breaking news, and the stories that keep you up at night.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/night-desk/articles/darian-ozan-grand-parkway.html",
+   "url": "https://midnightmichigan.github.io/night-desk/articles/darian-ozan-grand-parkway.html",
+   "title": "He called 911 on Christmas morning — then deputies charged him with murder",
+   "summary": "A woman was found shot dead beside a vehicle on Grand Parkway East in Montgomery County, Texas, on Christmas morning. The man who called 911, Darian Ozan, 29, was detained and charged with murder.",
+   "date_published": "2026-12-25T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/night-desk/assets/img/darian-ozan-grand-parkway-card.png"
+  },
+  {
    "id": "https://midnightmichigan.github.io/night-desk/articles/rose-township-fire.html",
    "url": "https://midnightmichigan.github.io/night-desk/articles/rose-township-fire.html",
    "title": "One dead, another injured in Christmas Day house fire in Rose Township",
@@ -156,14 +164,6 @@
    "summary": "Royal Oak police recovered about 30 shell casings outside a short-term rental where roughly 30 young adults and teenagers were gathered early Monday. Nobody was hurt, and two people were arrested.",
    "date_published": "2026-12-22T12:00:00Z",
    "image": "https://midnightmichigan.github.io/night-desk/assets/img/royal-oak-party-shooting-card.png"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/night-desk/articles/jackson-7eleven-shooting.html",
-   "url": "https://midnightmichigan.github.io/night-desk/articles/jackson-7eleven-shooting.html",
-   "title": "Two suspects sought after man shot at Jackson County 7-Eleven",
-   "summary": "Blackman-Leoni public safety officials are trying to identify two men and a blue Chevrolet Silverado after a 29-year-old was shot in the leg early Saturday at a 7-Eleven near Airport Road and County Farm Road.",
-   "date_published": "2026-12-22T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/night-desk/assets/img/jackson-7eleven-shooting-card.png"
   }
  ]
 }
