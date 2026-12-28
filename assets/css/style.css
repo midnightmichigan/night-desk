@@ -56,3 +56,5 @@ article.story blockquote{border-left:3px solid #f2b134;padding:6px 16px;margin:1
 .about p{margin-bottom:1em}
 footer{border-top:1px solid #2b2318;text-align:center;padding:22px;color:#6f6552;font-size:.85rem}
 @media(max-width:640px){.feed-card{flex-direction:column}.feed-card img{width:100%;min-width:0}}
+:focus-visible{outline:3px solid currentColor;outline-offset:2px}
+@media print{header.top nav,.share,.related,.prevnext,.back,.archive-cta{display:none!important}body{background:#fff!important;color:#000!important}a{color:#000!important;text-decoration:underline}.feed-card,.related-card{box-shadow:none!important}}
