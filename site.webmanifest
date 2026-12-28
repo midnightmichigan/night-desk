@@ -10,10 +10,10 @@
  "lang": "en-US",
  "icons": [
   {
-   "src": "assets/img/robert-larry-ray-oviedo.jpg",
-   "type": "image/jpeg",
+   "src": "assets/img/jacob-rush-mugshot.png",
+   "type": "image/png",
    "purpose": "any",
-   "sizes": "980x651"
+   "sizes": "249x242"
   }
  ]
 }
