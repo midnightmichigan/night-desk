@@ -6,6 +6,14 @@
  "description": "News for the Graveyard Crew — true crime, breaking news, and the stories that keep you up at night.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/night-desk/articles/joshua-pina-sarasota-shooting.html",
+   "url": "https://midnightmichigan.github.io/night-desk/articles/joshua-pina-sarasota-shooting.html",
+   "title": "A man dead, his dog critically hurt — Sarasota police arrest Joshua Pina on murder charge",
+   "summary": "Joshua Pina, 31, was arrested Monday in Okeechobee County after a Bradenton man was found shot dead in Sarasota and his dog critically injured, police say.",
+   "date_published": "2026-12-28T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/night-desk/assets/img/joshua-pina-sarasota-card.png"
+  },
+  {
    "id": "https://midnightmichigan.github.io/night-desk/articles/jacob-rush-bellevue-lincoln-homicides.html",
    "url": "https://midnightmichigan.github.io/night-desk/articles/jacob-rush-bellevue-lincoln-homicides.html",
    "title": "One arrest, two cities, two bodies — Bellevue shooting leads police to a second victim in Lincoln",
@@ -156,14 +164,6 @@
    "summary": "A 37-year-old Kalamazoo man suspected in a Wednesday-morning carjacking is in custody after a police pursuit ended with the vehicle rear-ending a Life ambulance, Kalamazoo Department of Public Safety said via WKZO.",
    "date_published": "2026-12-23T12:00:00Z",
    "image": "https://midnightmichigan.github.io/night-desk/assets/img/kalamazoo-carjacking-ambulance-card.png"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/night-desk/articles/dexter-scales-reward.html",
-   "url": "https://midnightmichigan.github.io/night-desk/articles/dexter-scales-reward.html",
-   "title": "$25,000 reward added for double-murder suspect on the run more than 18 months",
-   "summary": "North Carolina Gov. Josh Stein announced Dec. 22 the state is offering up to $25,000 for information leading to the arrest and conviction of Dexter Lamar Scales Sr., 46, wanted in the June 12, 2025 murders of Samuel Brooks and Shanika Penn in Reidsville.",
-   "date_published": "2026-12-23T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/night-desk/assets/img/dexter-scales-reward-card.png"
   }
  ]
 }
