@@ -6,6 +6,14 @@
  "description": "News for the Graveyard Crew — true crime, breaking news, and the stories that keep you up at night.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/night-desk/articles/clawson-red-truck-child-approach.html",
+   "url": "https://midnightmichigan.github.io/night-desk/articles/clawson-red-truck-child-approach.html",
+   "title": "A Red Truck Stopped in Clawson. A 7-Year-Old Ran. Police Need That Truck on Camera.",
+   "summary": "Clawson police are asking residents near School Street and Selfridge Boulevard to check security cameras after a 7-year-old said two men in a small red truck told him to get in on Saturday afternoon.",
+   "date_published": "2026-12-29T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/night-desk/assets/img/clawson-red-truck-card.png"
+  },
+  {
    "id": "https://midnightmichigan.github.io/night-desk/articles/jaivion-hawkins-cold-case-anchorage.html",
    "url": "https://midnightmichigan.github.io/night-desk/articles/jaivion-hawkins-cold-case-anchorage.html",
    "title": "A room full of witnesses, and still no answers — soldier Jaivion Hawkins' unsolved Anchorage homicide spotlighted",
@@ -156,14 +164,6 @@
    "summary": "DeKalb County police responded to Flintwood Drive off Gresham Road around 4:17 a.m. Christmas Eve and found a man seriously injured by gunfire. No suspect or motive has been released.",
    "date_published": "2026-12-24T12:00:00Z",
    "image": "https://midnightmichigan.github.io/night-desk/assets/img/dekalb-flintwood-shooting-card.png"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/night-desk/articles/detroit-8mile-gas-station.html",
-   "url": "https://midnightmichigan.github.io/night-desk/articles/detroit-8mile-gas-station.html",
-   "title": "Man in his 20s shot and killed at Detroit gas station on Eight Mile",
-   "summary": "Detroit police say a man in his 20s was found with multiple gunshot wounds at a gas station in the 4100 block of West Eight Mile Road Wednesday night. He died at a hospital. His name and any suspect status have not been released.",
-   "date_published": "2026-12-24T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/night-desk/assets/img/detroit-8mile-gas-station-card.png"
   }
  ]
 }
