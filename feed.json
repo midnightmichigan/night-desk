@@ -6,6 +6,14 @@
  "description": "News for the Graveyard Crew — true crime, breaking news, and the stories that keep you up at night.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/night-desk/articles/julie-barnyock-cold-case.html",
+   "url": "https://midnightmichigan.github.io/night-desk/articles/julie-barnyock-cold-case.html",
+   "title": "She Called Her Dad for a Ride in 1993 and Vanished — 33 Years Later, a Trash Bag Led to an Arrest",
+   "summary": "Julie Barnyock, 18, disappeared from the Lansdale train station on Nov. 9, 1993. Prosecutors say DNA from discarded water bottles and razors led to Scott Hutchins' arrest on Dec. 27.",
+   "date_published": "2026-12-29T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/night-desk/assets/img/julie-barnyock-cold-case-card.png"
+  },
+  {
    "id": "https://midnightmichigan.github.io/night-desk/articles/branch-county-standoff-shooting.html",
    "url": "https://midnightmichigan.github.io/night-desk/articles/branch-county-standoff-shooting.html",
    "title": "A Pursuit, Shots at a Deputy, a Truck in a Ditch — Then a 30-Minute Standoff Ended in Gunfire in Branch County",
@@ -156,14 +164,6 @@
    "summary": "Bay County Deputy Chris VanHorn, shot during a Dec. 18 wellness check in Portsmouth Township, was discharged from the hospital on Christmas Eve. Deputy Jacob Richardson remains in critical condition.",
    "date_published": "2026-12-25T12:00:00Z",
    "image": "https://midnightmichigan.github.io/night-desk/assets/img/bay-county-vanhorn-discharged-card.png"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/night-desk/articles/kristin-carnahan-arrest.html",
-   "url": "https://midnightmichigan.github.io/night-desk/articles/kristin-carnahan-arrest.html",
-   "title": "Michigan woman killed visiting family for Christmas — man arrested, charged with murder",
-   "summary": "Kristin Carnahan, a Michigan prosthetist-orthotist visiting family in Columbus, Georgia, was shot multiple times Dec. 23. On Christmas Eve police announced Curtis Lee Spivey, 46, was arrested and charged with murder.",
-   "date_published": "2026-12-24T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/night-desk/assets/img/kristin-carnahan-arrest-card.png"
   }
  ]
 }
