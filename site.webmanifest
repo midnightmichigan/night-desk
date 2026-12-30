@@ -10,10 +10,10 @@
  "lang": "en-US",
  "icons": [
   {
-   "src": "assets/img/lake-man-booking-photos.jpg",
-   "type": "image/jpeg",
+   "src": "assets/img/westland-powers-avenue-card.png",
+   "type": "image/png",
    "purpose": "any",
-   "sizes": "1200x800"
+   "sizes": "1920x1080"
   }
  ]
 }
