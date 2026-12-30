@@ -10,10 +10,10 @@
  "lang": "en-US",
  "icons": [
   {
-   "src": "assets/img/julie-barnyock-cold-case-card.png",
-   "type": "image/png",
+   "src": "assets/img/lake-man-booking-photos.jpg",
+   "type": "image/jpeg",
    "purpose": "any",
-   "sizes": "1200x630"
+   "sizes": "1200x800"
   }
  ]
 }
