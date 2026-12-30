@@ -10,10 +10,10 @@
  "lang": "en-US",
  "icons": [
   {
-   "src": "assets/img/westland-powers-avenue-card.png",
+   "src": "assets/img/detroit-calloway-card.png",
    "type": "image/png",
    "purpose": "any",
-   "sizes": "1920x1080"
+   "sizes": "1200x630"
   }
  ]
 }
