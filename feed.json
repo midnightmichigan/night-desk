@@ -6,6 +6,14 @@
  "description": "News for the Graveyard Crew — true crime, breaking news, and the stories that keep you up at night.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/night-desk/articles/canton-marketplace-charges.html",
+   "url": "https://midnightmichigan.github.io/night-desk/articles/canton-marketplace-charges.html",
+   "title": "Canton update: Marketplace meetup turned armed robbery — suspects shot by victim, now charged",
+   "summary": "Canton police say a social-media marketplace sale at Holiday Estates turned into an armed robbery Sunday, and a legal gun owner shot both suspects in self-defense. Both are now charged.",
+   "date_published": "2026-12-31T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/night-desk/assets/img/canton-marketplace-charges-card.png"
+  },
+  {
    "id": "https://midnightmichigan.github.io/night-desk/articles/brighton-pursuit-crash.html",
    "url": "https://midnightmichigan.github.io/night-desk/articles/brighton-pursuit-crash.html",
    "title": "A Retail-Theft Stop in Brighton Turned Into a 36-Minute Chase Toward Detroit — Two Arrested After Crash",
@@ -156,14 +164,6 @@
    "summary": "Jacob Rush, 27, of Lincoln is in custody after a fatal Bellevue shooting early Monday — and investigators say that case led them to a second person dead inside a Lincoln apartment.",
    "date_published": "2026-12-28T12:00:00Z",
    "image": "https://midnightmichigan.github.io/night-desk/assets/img/jacob-rush-mugshot.png"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/night-desk/articles/charles-collins-cold-case-cassette.html",
-   "url": "https://midnightmichigan.github.io/night-desk/articles/charles-collins-cold-case-cassette.html",
-   "title": "A forgotten cassette tape cracks a 41-year-old killing of Navy veteran Charles Collins",
-   "summary": "Oviedo police say a 2000 interview tape, found in April 2026, held an admission in the 1985 beating death of security guard Charles Collins — and Robert Larry Ray, 74, is now charged.",
-   "date_published": "2026-12-28T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/night-desk/assets/img/robert-larry-ray-oviedo.jpg"
   }
  ]
 }
