@@ -10,10 +10,10 @@
  "lang": "en-US",
  "icons": [
   {
-   "src": "assets/img/milton-simon-fbi.jpg",
+   "src": "assets/img/brighton-pursuit-card.jpg",
    "type": "image/jpeg",
    "purpose": "any",
-   "sizes": "655x692"
+   "sizes": "1200x630"
   }
  ]
 }
