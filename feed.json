@@ -6,6 +6,14 @@
  "description": "News for the Graveyard Crew — true crime, breaking news, and the stories that keep you up at night.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/night-desk/articles/taylor-gas-station-charges.html",
+   "url": "https://midnightmichigan.github.io/night-desk/articles/taylor-gas-station-charges.html",
+   "title": "Her Braids Stopped the Blade. Now He's Charged From a Hospital Bed — Taylor Gas-Station Suspect Faces 3 Assault-With-Intent-to-Murder Counts",
+   "summary": "Marlon Hicks Jr. of Belleville was arraigned in the hospital Wednesday on seven counts in the Dec. 27 Taylor gas-station attack, with bond set at $330,000, FOX 2 Detroit reported.",
+   "date_published": "2026-12-31T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/night-desk/assets/img/taylor-gas-station-charges-card.png"
+  },
+  {
    "id": "https://midnightmichigan.github.io/night-desk/articles/grosse-pointe-housekeeper-thefts.html",
    "url": "https://midnightmichigan.github.io/night-desk/articles/grosse-pointe-housekeeper-thefts.html",
    "title": "She Cleaned Their Homes. Prosecutors Say She Was Stealing From Them — 6 Grosse Pointe Houses, and Police Think There May Be More",
@@ -156,14 +164,6 @@
    "summary": "Two people were taken to a hospital with non-life-threatening injuries Sunday afternoon in Canton Township, and two others were arrested. Police say there is no threat to the community.",
    "date_published": "2026-12-27T12:00:00Z",
    "image": "https://midnightmichigan.github.io/night-desk/assets/img/canton-holiday-estates-shooting-card.png"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/night-desk/articles/taylor-gas-station-stabbing.html",
-   "url": "https://midnightmichigan.github.io/night-desk/articles/taylor-gas-station-stabbing.html",
-   "title": "Rideshare driver sought help at Taylor gas station; two men stabbed helping her, suspect shot by police",
-   "summary": "A bystander and a gas station clerk were stabbed Sunday morning in Taylor after stepping in for a rideshare driver. Police shot the suspect once; he is in custody at a hospital.",
-   "date_published": "2026-12-27T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/night-desk/assets/img/taylor-gas-station-stabbing-card.png"
   }
  ]
 }
