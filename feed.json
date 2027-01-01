@@ -6,6 +6,14 @@
  "description": "News for the Graveyard Crew — true crime, breaking news, and the stories that keep you up at night.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/night-desk/articles/michael-swaczak-cold-case-reward.html",
+   "url": "https://midnightmichigan.github.io/night-desk/articles/michael-swaczak-cold-case-reward.html",
+   "title": "He vanished on New Year's Day 1990. Thirty-seven years later, a $100,000 reward still stands for Michael Swaczak",
+   "summary": "NSW Police marked the 37th anniversary of 16-year-old Michael Swaczak's disappearance by releasing his school photo and a recreation of the outfit he was last seen wearing. The $100,000 reward first offered in 1996 remains on the table.",
+   "date_published": "2027-01-01T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/night-desk/assets/img/michael-swaczak-police.jpg"
+  },
+  {
    "id": "https://midnightmichigan.github.io/night-desk/articles/livonia-porch-pirate-at-large.html",
    "url": "https://midnightmichigan.github.io/night-desk/articles/livonia-porch-pirate-at-large.html",
    "title": "66 Christmas packages stolen, most found opened and empty — police now have the suspect's face on video",
@@ -156,14 +164,6 @@
    "summary": "Project: Cold Case spotlighted Jaivion Hawkins on Dec. 28 — the 21-year-old Army motor transport operator was fatally shot at an Anchorage Airbnb party in November 2023, two others were wounded, and no one at the party has spoken up.",
    "date_published": "2026-12-28T12:00:00Z",
    "image": "https://midnightmichigan.github.io/night-desk/assets/img/jaivion-hawkins-case-file.png"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/night-desk/articles/michael-burkett-pontiac-shooting.html",
-   "url": "https://midnightmichigan.github.io/night-desk/articles/michael-burkett-pontiac-shooting.html",
-   "title": "Pontiac shooting turns fatal — Detroit man Michael Lee Burkett, 50, dies, second man wounded",
-   "summary": "Michael Lee Burkett, 50, of Detroit died Monday from injuries in a Sunday night Pontiac shooting near Woodward Avenue and Turk Street that also wounded a 49-year-old Pontiac man, the Oakland County Sheriff's Office said.",
-   "date_published": "2026-12-28T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/night-desk/assets/img/michael-burkett-pontiac-card.png"
   }
  ]
 }

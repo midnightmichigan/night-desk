@@ -10,10 +10,10 @@
  "lang": "en-US",
  "icons": [
   {
-   "src": "assets/img/livonia-porch-pirate-card.png",
-   "type": "image/png",
+   "src": "assets/img/michael-swaczak-police.jpg",
+   "type": "image/jpeg",
    "purpose": "any",
-   "sizes": "1920x1080"
+   "sizes": "800x600"
   }
  ]
 }
