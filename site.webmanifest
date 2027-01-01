@@ -10,10 +10,10 @@
  "lang": "en-US",
  "icons": [
   {
-   "src": "assets/img/michael-swaczak-police.jpg",
+   "src": "assets/img/tristan-archer-wa-police.jpg",
    "type": "image/jpeg",
    "purpose": "any",
-   "sizes": "800x600"
+   "sizes": "1280x720"
   }
  ]
 }
