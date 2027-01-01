@@ -6,6 +6,14 @@
  "description": "News for the Graveyard Crew — true crime, breaking news, and the stories that keep you up at night.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/night-desk/articles/st-paul-first-homicide-2027.html",
+   "url": "https://midnightmichigan.github.io/night-desk/articles/st-paul-first-homicide-2027.html",
+   "title": "St. Paul's first homicide of 2027 came 40 minutes into the new year",
+   "summary": "A juvenile male was found shot in the chest outside a Saint Clair Avenue residence at about 12:40 a.m. on Jan. 1 and died at the scene. Police say an adult male suspect was taken into custody without incident.",
+   "date_published": "2027-01-01T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/night-desk/assets/img/st-paul-first-homicide-2027-card.png"
+  },
+  {
    "id": "https://midnightmichigan.github.io/night-desk/articles/ash-township-home-invasion.html",
    "url": "https://midnightmichigan.github.io/night-desk/articles/ash-township-home-invasion.html",
    "title": "Three armed men held a Michigan homeowner captive on New Year's Day — then vanished",
@@ -156,14 +164,6 @@
    "summary": "Julie Barnyock, 18, disappeared from the Lansdale train station on Nov. 9, 1993. Prosecutors say DNA from discarded water bottles and razors led to Scott Hutchins' arrest on Dec. 27.",
    "date_published": "2026-12-29T12:00:00Z",
    "image": "https://midnightmichigan.github.io/night-desk/assets/img/julie-barnyock-cold-case-card.png"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/night-desk/articles/branch-county-standoff-shooting.html",
-   "url": "https://midnightmichigan.github.io/night-desk/articles/branch-county-standoff-shooting.html",
-   "title": "A Pursuit, Shots at a Deputy, a Truck in a Ditch — Then a 30-Minute Standoff Ended in Gunfire in Branch County",
-   "summary": "A woman is dead after an officer-involved shooting west of Kinderhook early Tuesday following a pursuit from Coldwater and a standoff in a farm field. Michigan State Police are investigating.",
-   "date_published": "2026-12-29T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/night-desk/assets/img/branch-county-standoff-card.png"
   }
  ]
 }
