@@ -10,10 +10,10 @@
  "lang": "en-US",
  "icons": [
   {
-   "src": "assets/img/whiteford-home-invasion-card.png",
-   "type": "image/png",
+   "src": "assets/img/jamar-horride-wxyz.jpg",
+   "type": "image/jpeg",
    "purpose": "any",
-   "sizes": "1920x1080"
+   "sizes": "1536x2048"
   }
  ]
 }
