@@ -6,6 +6,14 @@
  "description": "News for the Graveyard Crew — true crime, breaking news, and the stories that keep you up at night.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/night-desk/articles/oakley-parents-teen-arrest.html",
+   "url": "https://midnightmichigan.github.io/night-desk/articles/oakley-parents-teen-arrest.html",
+   "title": "Parents found shot in bed in Oakley — their 17-year-old son is in custody on two murder counts",
+   "summary": "Sergio Castaneda Nungaray, 40, and Melissa Nungaray, 39, were found dead in their Oakley home on Dec. 29. Their two 3-year-old children were unharmed, and their 17-year-old son was arrested in Victorville the next day.",
+   "date_published": "2027-01-01T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/night-desk/assets/img/oakley-parents-teen-arrest-card.png"
+  },
+  {
    "id": "https://midnightmichigan.github.io/night-desk/articles/detroit-nye-three-shootings.html",
    "url": "https://midnightmichigan.github.io/night-desk/articles/detroit-nye-three-shootings.html",
    "title": "Three people shot dead in just over three hours closed out Detroit's 2026",
@@ -156,14 +164,6 @@
    "summary": "A 47-year-old Westland man died after being shot inside a Powers Avenue home on Dec. 26. Police arrested a 35-year-old woman at the scene and say there is no threat to the public.",
    "date_published": "2026-12-30T12:00:00Z",
    "image": "https://midnightmichigan.github.io/night-desk/assets/img/westland-powers-avenue-card.png"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/night-desk/articles/lake-man-lumley-cold-case.html",
-   "url": "https://midnightmichigan.github.io/night-desk/articles/lake-man-lumley-cold-case.html",
-   "title": "They Called Him \"Lake Man\" for 26 Years — Now a Capital Murder Arrest in the Beaver Lake Cold Case",
-   "summary": "John Douglas Rollins Jr.'s remains were found in Beaver Lake in 1996 and went unidentified for decades. DNA gave him his name back — and on Dec. 29, James Clair Lumley was arrested for capital murder.",
-   "date_published": "2026-12-29T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/night-desk/assets/img/lake-man-booking-photos.jpg"
   }
  ]
 }
