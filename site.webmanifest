@@ -10,10 +10,10 @@
  "lang": "en-US",
  "icons": [
   {
-   "src": "assets/img/oakley-parents-teen-arrest-card.png",
+   "src": "assets/img/campbellsville-amber-alert-card.png",
    "type": "image/png",
    "purpose": "any",
-   "sizes": "1920x1080"
+   "sizes": "1200x630"
   }
  ]
 }
