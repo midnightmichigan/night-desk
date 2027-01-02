@@ -6,6 +6,14 @@
  "description": "News for the Graveyard Crew — true crime, breaking news, and the stories that keep you up at night.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/night-desk/articles/whiteford-home-invasion.html",
+   "url": "https://midnightmichigan.github.io/night-desk/articles/whiteford-home-invasion.html",
+   "title": "The 911 call went silent — then deputies found him on the porch",
+   "summary": "Two Whiteford Township residents were hospitalized after a man allegedly broke through their back door, grabbed a kitchen knife, and was arrested on their porch. A 33-year-old Toledo man faces home invasion and assault-with-intent-to-murder charges.",
+   "date_published": "2027-01-02T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/night-desk/assets/img/whiteford-home-invasion-card.png"
+  },
+  {
    "id": "https://midnightmichigan.github.io/night-desk/articles/campbellsville-amber-alert.html",
    "url": "https://midnightmichigan.github.io/night-desk/articles/campbellsville-amber-alert.html",
    "title": "Door kicked in, teen gone — found after a crash in Tennessee, suspect arrested",
@@ -156,14 +164,6 @@
    "summary": "Detroit police flagged social-media videos to Dearborn Heights police on Dec. 29. Officers arrested the alleged attacker at a west-side home and paramedics checked the elderly woman. No charges had been filed as of Tuesday night.",
    "date_published": "2026-12-30T12:00:00Z",
    "image": "https://midnightmichigan.github.io/night-desk/assets/img/dearborn-heights-mother-card.png"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/night-desk/articles/detroit-calloway-christmas-assault.html",
-   "url": "https://midnightmichigan.github.io/night-desk/articles/detroit-calloway-christmas-assault.html",
-   "title": "Detroit Woman Survived Christmas Morning Hammer and Knife Attack, Prosecutors Say; Bond Hearing Today",
-   "summary": "A 69-year-old Detroit man faces assault with intent to murder after prosecutors say he attacked his sleeping wife on Christmas morning. She survived and called 911. A judge reviews his $500,000 bond today.",
-   "date_published": "2026-12-30T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/night-desk/assets/img/detroit-calloway-card.png"
   }
  ]
 }
